@@ -1,0 +1,14 @@
+C:\Users\denni\Documents\TicTacToe\bin\Debug\net10.0\TicTacToe.exe
+C:\Users\denni\Documents\TicTacToe\bin\Debug\net10.0\TicTacToe.deps.json
+C:\Users\denni\Documents\TicTacToe\bin\Debug\net10.0\TicTacToe.runtimeconfig.json
+C:\Users\denni\Documents\TicTacToe\bin\Debug\net10.0\TicTacToe.dll
+C:\Users\denni\Documents\TicTacToe\bin\Debug\net10.0\TicTacToe.pdb
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\TicTacToe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\TicTacToe.AssemblyInfoInputs.cache
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\TicTacToe.AssemblyInfo.cs
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\TicTacToe.csproj.CoreCompileInputs.cache
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\TicTacToe.dll
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\refint\TicTacToe.dll
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\TicTacToe.pdb
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\TicTacToe.genruntimeconfig.cache
+C:\Users\denni\Documents\TicTacToe\obj\Debug\net10.0\ref\TicTacToe.dll
