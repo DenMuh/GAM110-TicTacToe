@@ -12,10 +12,19 @@ namespace TicTacToe
 		// The marker this player places on the board.
 		public char Symbol { get; }
 
-		public Player(string name, char symbol)
-		{
-			Name = name;
-			Symbol = symbol;
-		}
-	}
+		        public Player(string name, char symbol)
+        {
+            Name = name;
+            Symbol = symbol;
+        }
+
+        /// <summary>
+        /// Overrides the ToString method that every C# class inherits from object
+        /// (polymorphism), so a Player displays as "Player X (X)".
+        /// </summary>
+        public override string ToString()
+        {
+            return $"{Name} ({Symbol})";
+        }
+    }
 }

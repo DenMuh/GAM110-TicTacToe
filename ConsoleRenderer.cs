@@ -29,9 +29,10 @@ namespace TicTacToe
 
             // Only show whose turn it is while a game is in progress
             // (null is passed in when the game has just ended).
-            if (currentPlayer != null)
+            // {currentPlayer} calls Player's overridden ToString() (polymorphism).
+		if (currentPlayer != null)
             {
-                Console.WriteLine($"{currentPlayer.Name}'s turn ({currentPlayer.Symbol})");
+                Console.WriteLine($"Turn: {currentPlayer}");
             }
         }
 
